@@ -1,0 +1,89 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 52px 140px;
+}
+
+
+nav a{
+text-decoration: none;
+color: black;
+}
+
+
+.head{
+display: flex;
+gap: 70px;
+font-size: 20px;
+}
+
+main{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 60px;
+}
+
+main img{
+width: 668px;
+height: 446px;
+}
+
+.left{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap: 60px;
+}
+
+
+.left h1{
+font-family: "joystik";
+color: red;
+font-size: 60px;
+}
+
+
+@font-face {
+    font-family: "joystik";
+    src: url(Jersey10-Regular.ttf);
+}
+
+
+article{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap: 50px;
+padding: 50px 0;
+}
+
+
+.gallery{
+display: flex;
+align-items: center;
+justify-content: space-between;
+width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
